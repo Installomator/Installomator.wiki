@@ -31,7 +31,9 @@ We now have tutorials for label creatin. Trying to illustrate the procedure to b
 
 ### Advanced label creation
 
-These are coming from the materials for the JNUC 2022 session, titled "Installomator and Making Your Own Labels", by Søren Theilgaard (Theile)
+Material from JNUC 2022 session 1100, titled "Installomator and Making Your Own Labels", by Søren Theilgaard (Theile)
+
+[Link to JNUC 2022 session 1100](https://reg.jamf.com/flow/jamf/jnuc2022/home22/page/sessioncatalog/session/16498457730230018UDg).
 
 - [DisplayLink Manager label (as shown in the late part of the presentation)](Advanced-labels/DisplayLink-Manager-label.md)
 - [ClickShare-label](Advanced-labels/ClickShare-label.md)

@@ -39,7 +39,10 @@ The version of Installomator.sh in the installation pkg has `DEBUG=0`.
 
 ## Use Installomator with various MDM solutions
 
-- [Jamf Pro](MDM:-Jamf-Pro)
-- [Mosyle](MDM:-Mosyle-(Business,-Fuse,-and-Manager))
-- [Addigy](MDM:-Addigy)
+- [Jamf Pro](https://github.com/Installomator/Installomator/wiki/MDM:-Jamf-Pro)
+- [Mosyle](https://github.com/Installomator/Installomator/wiki/MDM:-Mosyle-(Business,-Fuse,-and-Manager))
+- [Addigy](https://github.com/Installomator/Installomator/wiki/MDM:-Addigy)
+- [Microsoft Intune](https://github.com/Installomator/Installomator/wiki/MDM:-Microsoft-Intune-(Endpoint-Manager))
+- [Workspace One](https://github.com/Installomator/Installomator/wiki/MDM:WorkspaceONE)
+- [Jamf School](https://github.com/Installomator/Installomator/wiki/MDM:-Jamf-School)
 

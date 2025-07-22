@@ -76,7 +76,7 @@ We want this variable for all applications and tools where it is possible. We wi
 When the version is being compared to the locally installed app, sometimes we need another field than `CFBundleShortVersionString`. Often `CFBundleVersion` is the right one, but technically it could be another field. It's usually dependant on what number the web sites most easily returns.
 
 - `packageID` (optional, only recommended for non-app installs)
-This variable is for pkg bundle IDs. Very useful if a pkg only installs command line tools, or the app is not located in /Applications. (See label `desktoppr`, `golang`, `installomator_st`, `odrive`, or `teamviewerhost`) *Keep in mind*, if the app is uninstalled but the package receipt is in place, Installomator will think it's installed.
+This variable is for pkg bundle IDs. **Do not use** this variable if the app is in `/Applications`. Used for pkgs that only installs command line tools, which Installomator won't discover, or the app is not located in /Applications. (See label `desktoppr`, `golang`, `installomator_st`, `odrive`, or `teamviewerhost`) *Keep in mind*, if the app is uninstalled but the package receipt is still in place, Installomator will think it's installed.
 
 
 

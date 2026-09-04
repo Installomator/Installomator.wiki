@@ -39,6 +39,7 @@ The type of installation. Possible values:
      - `pkgInDmg`: a pkg file inside a disk image
      - `pkgInZip`: a pkg file inside a zip
      - `appInDmgInZip`: an app in a dmg file that has been zip'ed
+     - `pkgInDmgInZip`: an pkg in a dmg file that has been zip'ed
 
 - `downloadURL`:
 The URL from which to download the archive.

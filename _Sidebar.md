@@ -20,12 +20,12 @@
 
 ## Using Specific MDM
 
-- [Addigy](MDM:-Addigy)
-- [Jamf Pro](MDM:-Jamf-Pro)
-- [Jamf School](MDM:-Jamf-School)
-- [Microsoft Intune](MDM:-Microsoft-Intune-(Endpoint-Manager))
-- [Mosyle](MDM:-Mosyle-(Business,-Fuse,-and-Manager))
-- [Workspace ONE](MDM:WorkspaceONE)
+- [Addigy](https://github.com/Installomator/Installomator/wiki/MDM%3A-Addigy)
+- [Jamf Pro](https://github.com/Installomator/Installomator/wiki/MDM%3A-Jamf-Pro)
+- [Jamf School](https://github.com/Installomator/Installomator/wiki/MDM%3A-Jamf-School)
+- [Microsoft Intune](https://github.com/Installomator/Installomator/wiki/MDM%3A-Microsoft-Intune-%28Endpoint-Manager%29)
+- [Mosyle](https://github.com/Installomator/Installomator/wiki/MDM%3A-Mosyle-%28Business%2C-Fuse%2C-and-Manager%29)
+- [Workspace ONE](https://github.com/Installomator/Installomator/wiki/MDM%3AWorkspaceONE)
 
 ## Label Making Tutorials
 

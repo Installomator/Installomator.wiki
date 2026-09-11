@@ -46,4 +46,5 @@
 ## Resources
 
 - [Presentations](Presentations)
+- [Blogs and Websites](Blogs-and-Websites)
 - [Tools and Projects](Tools-and-Projects)

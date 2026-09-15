@@ -14,11 +14,11 @@ A curated list of tools and projects that use Installomator, depend on its label
 | Project | Description |
 | --- | --- |
 | [App Auto-Patch](https://github.com/App-Auto-Patch/App-Auto-Patch) | An MDM-agnostic patching workflow that discovers installed applications, matches them to Installomator labels, and uses Installomator with swiftDialog to provide automated updates and user deferrals. |
-| [Intuneomator](https://github.com/gilburns/Intuneomator) | A macOS application for managing application deployments in Microsoft Intune using Installomator's label catalog. |
+| [Intuneomator](https://intuneomator.org) | A macOS application for managing application deployments in Microsoft Intune using Installomator's label catalog. |
 | [Patcher](https://github.com/liquidz00/Patcher) | A patching and reporting tool that matches Jamf Pro patch titles against Installomator's label catalog. |
 | [Patchomator](https://github.com/Mac-Nerd/patchomator) | A management script that discovers installed applications, maps them to Installomator labels, and invokes Installomator to apply updates. |
 | [Pckgr](https://intunepckgr.com) | An application deployment service whose macOS repository uses Installomator-based scripts to install and update applications through Microsoft Intune. |
-| [Third-Party-Patcher](https://github.com/gilburns/Third-Party-Patcher) | An MDM-agnostic, daemon-based patching system that uses Installomator labels to discover applications, stage installers, apply updates, and provide user prompts through swiftDialog. |
+| [Third-Party-Patcher](https://thirdpartypatcher.org) | An MDM-agnostic, daemon-based patching system that uses Installomator labels to discover applications, stage installers, apply updates, and provide user prompts through swiftDialog. |
 
 ## Label and Workflow Tools
 

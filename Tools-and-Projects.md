@@ -18,7 +18,7 @@ A curated list of tools and projects that use Installomator, depend on its label
 | [Patcher](https://github.com/liquidz00/Patcher) | A patching and reporting tool that matches Jamf Pro patch titles against Installomator's label catalog. |
 | [Patchomator](https://github.com/Mac-Nerd/patchomator) | A management script that discovers installed applications, maps them to Installomator labels, and invokes Installomator to apply updates. |
 | [Pckgr](https://intunepckgr.com) | An application deployment service whose macOS repository uses Installomator-based scripts to install and update applications through Microsoft Intune. |
-| [Third-Party-Patcher](https://thirdpartypatcher.org) | An MDM-agnostic, daemon-based patching system that uses Installomator labels to discover applications, stage installers, apply updates, and provide user prompts through swiftDialog. |
+| [Third Party Patcher](https://thirdpartypatcher.org) | An MDM-agnostic, daemon-based patching system that uses Installomator labels to discover applications, stage installers, apply updates, and provide user prompts through swiftDialog. |
 
 ## Label and Workflow Tools
 

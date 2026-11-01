@@ -46,6 +46,8 @@ Installomator has a number of exit codes when something goes wrong:
 
 `77`: No Download URL Set, this is an update only application and the updater failed
 
+`95`: Software title is compatible with Apple Silicon only
+
 `98`: Installomater requires at least macOS Mojave
 
 `99`: Unknown type

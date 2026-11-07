@@ -44,7 +44,15 @@ Installomator has a number of exit codes when something goes wrong:
 
 `24`: Active display sleep assertion detected (v10, previously `1`)
 
+`25`: Timed out waiting for user response
+
+`50`: Invalid response from update xml/json/txt feed
+
+`75`: App is running and cannot be updated
+
 `77`: No Download URL Set, this is an update only application and the updater failed
+
+`89`: This label requires additional parameters that were not provided
 
 `95`: Software title is compatible with Apple Silicon only
 
